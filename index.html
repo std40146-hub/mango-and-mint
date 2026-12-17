@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Mango & Mint - Delicious food, fresh ingredients, and unforgettable dining experiences.">
+
+    <title>Mango & Mint | Fresh Flavours, Happy Moments</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Internal CSS: Page-specific styling -->
+    <style>
+        .hero-tagline {
+            color: #fff3c4;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .highlight {
+            background: #fff0c2;
+            padding: 5px 12px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        #form-message {
+            margin-top: 12px;
+            font-weight: 600;
+        }
+    </style>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                🥭 Mango <span>&</span> Mint
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content container">
+
+                <p class="hero-tagline">Fresh ingredients. Amazing taste.</p>
+
+                <h1>
+                    A Little Taste<br>
+                    Of <span>Happiness!</span>
+                </h1>
+
+                <p class="hero-description">
+                    Welcome to Mango & Mint, where every bite brings
+                    fresh flavours, colourful moments, and unforgettable
+                    memories.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+                    <a href="#about" class="btn btn-outline">Discover Us</a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900"
+                    alt="Delicious gourmet burger with fresh ingredients">
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-padding" id="about">
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
+                        alt="Beautiful restaurant dining area">
+                </div>
+
+                <div class="about-content">
+                    <span class="section-label">OUR STORY</span>
+
+                    <h2>Good Food, Great Mood!</h2>
+
+                    <p>
+                        At Mango & Mint, we believe food is more than
+                        something you eat. It is an experience that
+                        brings people together.
+                    </p>
+
+                    <p>
+                        Our restaurant combines fresh ingredients,
+                        creative recipes, and friendly service to
+                        make every visit special.
+                    </p>
+
+                    <p class="highlight">
+                        Freshness is our secret ingredient!
+                    </p>
+
+                    <a href="#menu" class="btn btn-primary">Discover Our Food</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">TASTY & FRESH</span>
+                    <h2>Explore Our Menu</h2>
+                    <p>Something delicious for every craving!</p>
+                </div>
+
+                <div class="menu-grid">
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                            alt="Classic cheeseburger">
+                        <div class="menu-card-content">
+                            <h3>Classic Burger</h3>
+                            <p>Juicy grilled patty, fresh lettuce, cheese, and special sauce.</p>
+                            <div class="menu-price">
+                                <span>Rs. 850</span>
+                                <span>🍔</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                            alt="Freshly baked pizza">
+                        <div class="menu-card-content">
+                            <h3>Cheesy Pizza</h3>
+                            <p>Delicious cheesy pizza topped with fresh vegetables.</p>
+                            <div class="menu-price">
+                                <span>Rs. 1,200</span>
+                                <span>🍕</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
+                            alt="Fresh pasta">
+                        <div class="menu-card-content">
+                            <h3>Creamy Pasta</h3>
+                            <p>Rich creamy sauce mixed with perfectly cooked pasta.</p>
+                            <div class="menu-price">
+                                <span>Rs. 950</span>
+                                <span>🍝</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+                            alt="Fresh healthy salad">
+                        <div class="menu-card-content">
+                            <h3>Fresh Salad</h3>
+                            <p>A colourful mix of fresh vegetables and tasty dressing.</p>
+                            <div class="menu-price">
+                                <span>Rs. 650</span>
+                                <span>🥗</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600"
+                            alt="Refreshing fruit drink">
+                        <div class="menu-card-content">
+                            <h3>Mint Mojito</h3>
+                            <p>A refreshing mint and lime drink for sunny days.</p>
+                            <div class="menu-price">
+                                <span>Rs. 450</span>
+                                <span>🥤</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"
+                            alt="Chocolate dessert">
+                        <div class="menu-card-content">
+                            <h3>Chocolate Delight</h3>
+                            <p>A rich chocolate dessert to finish your meal perfectly.</p>
+                            <div class="menu-price">
+                                <span>Rs. 550</span>
+                                <span>🍫</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- OFFERS SECTION -->
+        <section class="offers section-padding" id="offers">
+            <div class="container offers-content">
+
+                <div>
+                    <span class="section-label">SPECIAL TREAT</span>
+                    <h2>Good Food Deserves Great Deals!</h2>
+                    <p>
+                        Enjoy our special combo offer. Bring your
+                        friends and share the happiness.
+                    </p>
+                    <a href="#contact" class="btn btn-light">Get In Touch</a>
+                </div>
+
+                <div class="offer-circle">
+                    <span>COMBO</span>
+                    <strong>20%</strong>
+                    <span>OFF</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">SAY HELLO</span>
+                    <h2>We'd Love To Hear From You!</h2>
+                    <p>Have a question or want to make an enquiry? Send us a message.</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info">
+                        <h3>Visit Mango & Mint</h3>
+
+                        <p>📍 Address: Main Boulevard, Karachi, Pakistan</p>
+                        <p>📞 Phone: +92 300 1234567</p>
+                        <p>✉️ Email: hello@mangoandmint.example</p>
+                        <p>🕒 Opening Hours: 12 PM – 11 PM</p>
+
+                        <p class="contact-note">
+                            Great food, friendly service, and happy moments
+                            are always waiting for you!
+                        </p>
+                    </div>
+
+                    <form id="contactForm" class="contact-form" novalidate>
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Write your message..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message
+                        </button>
+
+                        <p id="form-message" role="status" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    🥭 Mango <span>&</span> Mint
+                </a>
+                <p>Fresh Flavours, Happy Moments.</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 Mango & Mint. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+
+MANGO & MINT - AI PROMPT ENGINEERING DOCUMENTATION
+
+PROJECT CATEGORY:
+Restaurant Menu & Information Portal
+
+PROJECT NAME:
+Mango & Mint - Fresh Flavours, Happy Moments
+
+
+PROMPT 1: BUSINESS BRAND IDENTITY
+
+Act as a professional branding specialist.
+Create a unique restaurant brand identity for a modern
+restaurant named Mango & Mint.
+
+The restaurant should focus on fresh ingredients,
+delicious food, friendly service, and memorable dining
+experiences.
+
+Generate:
+- Restaurant name and slogan
+- Brand personality
+- Target audience
+- Color palette
+- Brand mission
+- Short business introduction
+
+Use a colorful, creative, welcoming, and modern tone.
+
+
+PROMPT 2: WEBSITE HEADINGS AND CONTENT
+
+Act as a professional website content writer.
+
+Generate engaging and attractive website content for
+Mango & Mint, a restaurant website.
+
+Create content for:
+- Home section
+- About Us section
+- Restaurant introduction
+- Menu section
+- Special Offers section
+- Contact section
+- Footer
+
+Use short, friendly, persuasive sentences.
+The content should attract customers and encourage
+them to explore the restaurant.
+
+
+PROMPT 3: FOOD AND PRODUCT DESCRIPTIONS
+
+Act as a restaurant menu copywriter.
+
+Create appealing menu descriptions for these items:
+
+1. Classic Burger
+2. Cheesy Pizza
+3. Creamy Pasta
+4. Fresh Salad
+5. Mint Mojito
+6. Chocolate Delight
+
+Include:
+- Food item name
+- Short description
+- Suggested price in Pakistani Rupees
+- Suitable food emoji
+
+Make descriptions attractive, concise, and suitable
+for a modern restaurant website.
+
+
+PROMPT 4: CONTACT INFORMATION
+
+Act as a business content writer.
+
+Generate sample contact information for a fictional
+restaurant called Mango & Mint in Karachi, Pakistan.
+
+Include:
+- Restaurant address
+- Sample phone number
+- Sample email address
+- Opening hours
+- Social media links
+
+Make the information suitable for a professional
+restaurant website.
+
+IMPORTANT:
+All contact details are demonstration placeholders
+and must be replaced with verified business details
+before publication.
+
+
+PROMPT 5: WEBSITE DESIGN AND USER EXPERIENCE
+
+Act as a professional UI/UX designer and frontend
+developer.
+
+Suggest a colorful and creative restaurant website
+design using HTML5, CSS3, and JavaScript.
+
+Requirements:
+- Responsive design
+- Colorful hero section
+- Navigation menu
+- About section
+- Food menu cards
+- Special offers section
+- Contact form
+- Footer
+
+Use mango orange, yellow, green, and cream colors.
+Ensure the website works on desktop, tablet,
+and mobile devices.
+
+
+PROMPT 6: JAVASCRIPT FUNCTIONALITY
+
+Act as an experienced JavaScript developer.
+
+Write beginner-friendly JavaScript for a restaurant
+website.
+
+Include:
+- Mobile navigation toggle
+- DOM manipulation
+- Event listeners
+- Contact form validation
+- Email format validation
+- Success and error messages
+
+Use clear variable names and comments.
+Do not use external JavaScript libraries.
+
+
+PROMPT 7: PROJECT DOCUMENTATION
+
+Act as a technical documentation writer.
+
+Create a professional README.md file for a restaurant
+website project called Mango & Mint.
+
+Include:
+- Project overview
+- Project features
+- Technologies used
+- Folder structure
+- Installation instructions
+- How to run the project
+- GitHub repository setup
+- GitHub Pages deployment instructions
+- Live demo URL placeholder
+
+Use simple and professional language.
+
+
+END OF AI PROMPT DOCUMENTATION
